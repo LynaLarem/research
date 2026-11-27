@@ -32,9 +32,11 @@ h1,h2,h3{font-family:var(--display);line-height:1.15;margin:0;text-wrap:balance}
 .label{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 
 .topbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding-top:24px}
-.navlinks{display:flex;flex-wrap:wrap;gap:16px}
+.navlinks{display:flex;flex-wrap:wrap;align-items:center;gap:16px}
 .navlinks a{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
 .navlinks a:hover{color:var(--accent)}
+.lang-btn{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.06em;cursor:pointer;padding:4px 10px;border-radius:4px;border:1.5px solid var(--accent);background:transparent;color:var(--accent);transition:background .15s,color .15s}
+.lang-btn:hover{background:var(--accent);color:var(--accent-ink)}
 
 header.hero{padding-block:48px 56px;border-bottom:1px solid var(--line)}
 .hero h1{font-size:clamp(40px,8vw,72px);font-weight:700;letter-spacing:-.02em;margin-top:8px}
@@ -105,151 +107,163 @@ footer p{max-width:60ch;margin:0}
 <div class="wrap">
 
 <nav class="topbar" aria-label="Primary navigation">
-  <div class="label">Portfolio · Constantine, Algeria</div>
+  <div class="label" data-i18n="top_loc">Portfolio · Constantine, Algeria</div>
   <div class="navlinks">
-    <a href="#research">Research</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#background">Education</a>
-    <a href="#contact">Contact</a>
+    <a href="#research" data-i18n="nav_research">Research</a>
+    <a href="#projects" data-i18n="nav_projects">Projects</a>
+    <a href="#skills" data-i18n="nav_skills">Skills</a>
+    <a href="#background" data-i18n="nav_education">Education</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">FR</button>
   </div>
 </nav>
 
 <header class="hero">
   <h1>Lyna Rouaida Larem</h1>
-  <div class="role">MSc in Software &amp; Intelligent Systems Engineering</div>
-  <p class="intro">I am a Master's graduate in Software and Intelligent Systems Engineering. For my Master's thesis—Fault Tolerance in Medical Cyber-Physical Systems through Runtime Monitoring</em> (graded 19/20). I developed a model-based runtime monitoring system that detects insulin-pump failures in an artificial pancreas without labelled data. I am currently seeking a PhD position across artificial intelligence, distributed systems, Edge–Cloud computing, Digital Twins, software engineering, or formal methods.</p>
-  <p class="interests"><b>Research interests:</b> Software Engineering; Artificial Intelligence, Machine Learning &amp; Deep Learning &amp; Edge–Cloud Computing & IoT; Digital Twins & Cyber-Physical Systems; System Modelling &amp; Dependable Systems; Runtime Verification & Formal Methods; &amp; DevOps & Automation.</p>
+  <div class="role" data-i18n="hero_role">MSc in Software &amp; Intelligent Systems Engineering</div>
+  <p class="intro" data-i18n-html="hero_intro">I am a Master's graduate in Software and Intelligent Systems Engineering. For my Master's thesis—<em>Fault Tolerance in Medical Cyber-Physical Systems through Runtime Monitoring</em> (graded 19/20)—I developed a model-based runtime monitoring system that detects insulin-pump failures in an artificial pancreas without labelled data. I am currently seeking a PhD position across software engineering, artificial intelligence, distributed systems, or formal methods.</p>
+  <p class="interests" data-i18n-html="hero_interests"><b>Research interests:</b> Software Engineering; Artificial Intelligence, Machine Learning &amp; Deep Learning; System Modelling &amp; Formal Methods; IoT, Cloud Computing, DevOps &amp; Automation; Cyber-Physical &amp; Dependable Systems.</p>
   <div class="actions">
     <a class="btn primary" href="https://github.com/LynaLarem" target="_blank" rel="noopener">GitHub</a>
     <a class="btn" href="https://linkedin.com/in/lyna-rouaida-l-4024a3254" target="_blank" rel="noopener">LinkedIn</a>
   </div>
   <div class="facts">
-    <span><b>3rd of 110</b> in the Bachelor's degree</span>
-    <span>Master's thesis <b>19/20</b></span>
-    <span>Master's degree awarded <b>June 2026</b></span>
+    <span data-i18n-html="fact_1"><b>3rd of 110</b> in the Bachelor's degree</span>
+    <span data-i18n-html="fact_2">Master's thesis <b>19/20</b></span>
+    <span data-i18n-html="fact_3">Master's degree awarded <b>June 2026</b></span>
   </div>
 </header>
 
 <section id="research">
-  <div class="label">Research</div>
-  <h2>Master's thesis</h2>
+  <div class="label" data-i18n="sec_res_lbl">Research</div>
+  <h2 data-i18n="sec_res_h2">Master's thesis</h2>
   <article class="card">
-    <div class="label">Master's thesis · 2026 · supervised by Dr. Fateh Latreche and Ms. Rayene Chabani · joint project with a classmate</div>
-    <a class="proj-link" href="https://github.com/LynaLarem/MCPS-syst-mes-cyber-physiques-m-dicaux.git" target="_blank" rel="noopener">View code &amp; technical report on GitHub →</a>
-    <h3>Fault Tolerance in Medical Cyber-Physical Systems through Runtime Monitoring</h3>
-    <p>An artificial pancreas delivers insulin automatically. If its pump fails, the patient receives no insulin and the glucose level can rise to dangerous values. The system detects this from the signals already present in the loop (continuous glucose monitor and insulin doses) and alerts the user on a phone.</p>
+    <div class="label" data-i18n="th_meta">Master's thesis · 2026 · supervised by Dr. Fateh Latreche and Ms. Rayene Chabani · joint project with a classmate</div>
+    <h3 data-i18n="th_title">Fault Tolerance in Medical Cyber-Physical Systems through Runtime Monitoring</h3>
+    <p data-i18n="th_p1">An artificial pancreas delivers insulin automatically. If its pump fails, the patient receives no insulin and the glucose level can rise to dangerous values. The system detects this from the signals already present in the loop (continuous glucose monitor and insulin doses) and alerts the user on a phone.</p>
     <ol class="steps">
-      <li><b>Kalman-filter detector.</b> Compares measured and predicted glucose and analyses the residuals in a sliding window, with a CUSUM score for slow drifts in the adult profile.</li>
-      <li><b>LISA-based detector.</b> Combines a glucose fault metric, an insulin fault metric and the glucose slope in a weighted score, with temporal confirmation.</li>
-      <li><b>Decision fusion.</b> Three confidence levels: normal, suspected failure, confirmed failure.</li>
+      <li data-i18n-html="th_s1"><b>Kalman-filter detector.</b> Compares measured and predicted glucose and analyses the residuals in a sliding window, with a CUSUM score for slow drifts in the adult profile.</li>
+      <li data-i18n-html="th_s2"><b>LISA-based detector.</b> Combines a glucose fault metric, an insulin fault metric and the glucose slope in a weighted score, with temporal confirmation.</li>
+      <li data-i18n-html="th_s3"><b>Decision fusion.</b> Three confidence levels: normal, suspected failure, confirmed failure.</li>
     </ol>
-    <p>Thresholds and window sizes are calibrated offline for each patient profile and evaluated in the SimGlucose simulator (UVa/Padova) on a virtual child, adolescent and adult.</p>
-    <ul class="tags"><li>Python</li><li>SimGlucose</li><li>Kalman filter</li><li>CUSUM</li><li>Runtime monitoring</li><li>Fault tolerance</li><li>No labelled data</li></ul>
+    <p data-i18n="th_p2">Thresholds and window sizes are calibrated offline for each patient profile and evaluated in the SimGlucose simulator (UVa/Padova) on a virtual child, adolescent and adult.</p>
+    <ul class="tags">
+      <li>Python</li><li>SimGlucose</li><li data-i18n="tag_kf">Kalman filter</li><li>CUSUM</li>
+      <li data-i18n="tag_rm">Runtime monitoring</li><li data-i18n="tag_ft">Fault tolerance</li><li data-i18n="tag_nl">No labelled data</li>
+    </ul>
     <div class="results">
-      <span class="label">Online detection, 24-hour simulation, 6 failure windows</span>
+      <span class="label" data-i18n="tbl_lbl">Online detection, 24-hour simulation, 6 failure windows</span>
       <div class="tablewrap">
         <table>
-          <thead><tr><th>Method</th><th>TP</th><th>FP</th><th>FN</th><th>Precision</th><th>Recall</th><th>F1</th></tr></thead>
+          <thead><tr><th data-i18n="th_m">Method</th><th>TP</th><th>FP</th><th>FN</th><th data-i18n="th_p">Precision</th><th data-i18n="th_r">Recall</th><th>F1</th></tr></thead>
           <tbody>
-            <tr><td>Kalman filter</td><td>5</td><td>2</td><td>1</td><td>71.4%</td><td>83.3%</td><td>76.9%</td></tr>
-            <tr><td>LISA, weighted score</td><td>5</td><td>2</td><td>1</td><td>71.4%</td><td>83.3%</td><td>76.9%</td></tr>
-            <tr><td>Decision fusion</td><td>4</td><td>1</td><td>2</td><td>80.0%</td><td>66.7%</td><td>72.7%</td></tr>
+            <tr><td data-i18n="td_kf">Kalman filter</td><td>5</td><td>2</td><td>1</td><td>71.4%</td><td>83.3%</td><td>76.9%</td></tr>
+            <tr><td data-i18n="td_lisa">LISA, weighted score</td><td>5</td><td>2</td><td>1</td><td>71.4%</td><td>83.3%</td><td>76.9%</td></tr>
+            <tr><td data-i18n="td_fus">Decision fusion</td><td>4</td><td>1</td><td>2</td><td>80.0%</td><td>66.7%</td><td>72.7%</td></tr>
           </tbody>
-          <caption>Fusion raises precision and lowers recall. A single 24-hour simulation: a proof of concept, not a clinical validation.</caption>
+          <caption data-i18n="tbl_cap">Fusion raises precision and lowers recall. A single 24-hour simulation: a proof of concept, not a clinical validation.</caption>
         </table>
       </div>
     </div>
-    <p style="margin:18px 0 0;color:var(--muted);font-size:14.5px"><b>Methods used:</b> state estimation and residual analysis, change-point detection for slow drifts, threshold calibration per profile, simulation-based evaluation with precision and recall.</p>
-    <p style="margin:10px 0 0;color:var(--muted);font-size:14.5px"><b>Next step identified in the thesis:</b> use the simulated scenarios as a dataset to train machine-learning models that improve detection.</p>
-    <!-- TODO: once the thesis repository is public, uncomment and update the link:
-    <div class="links"><a class="btn" href="https://github.com/LynaLarem/THESIS-REPO" target="_blank" rel="noopener">Code on GitHub</a></div> -->
+    <p style="margin:18px 0 0;color:var(--muted);font-size:14.5px" data-i18n-html="th_methods"><b>Methods used:</b> state estimation and residual analysis, change-point detection for slow drifts, threshold calibration per profile, simulation-based evaluation with precision and recall.</p>
+    <p style="margin:10px 0 0;color:var(--muted);font-size:14.5px" data-i18n-html="th_next"><b>Next step identified in the thesis:</b> use the simulated scenarios as a dataset to train machine-learning models that improve detection.</p>
   </article>
 </section>
 
 <section id="projects">
-  <div class="label">Projects</div>
-  <h2>Machine learning, software and systems</h2>
+  <div class="label" data-i18n="sec_proj_lbl">Projects</div>
+  <h2 data-i18n="sec_proj_h2">Machine learning, software and systems</h2>
   <div class="list">
     <div class="item">
       <div>
-        <div class="label">ML benchmark ·</div>
-        <h3>Predictive modeling on clinical datasets</h3>
+        <div class="label" data-i18n="p1_lbl">ML benchmark · Pair work</div>
+        <h3 data-i18n="p1_h3">Predictive modeling on clinical datasets</h3>
       </div>
       <div>
-        <p>Comparative evaluation of preprocessing pipelines (statistical imputation, categorical encoding, leakage-free scaling) and supervised baselines on two medical benchmarks: heart-disease classification (KNN, SVM, XGBoost, Random Forest; 63.93% accuracy) and diabetes progression regression (Lasso, Ridge, ElasticNet, SGD; 5-fold cross-validation). Python, scikit-learn, XGBoost.</p>
-        <a class="proj-link" href="https://github.com/LynaLarem/clinical-ml-benchmark.git" target="_blank" rel="noopener">View code &amp; technical report on GitHub →</a>
+        <p data-i18n="p1_p">Comparative evaluation of preprocessing pipelines (statistical imputation, categorical encoding, leakage-free scaling) and supervised baselines on two medical benchmarks: heart-disease classification (KNN, SVM, XGBoost, Random Forest; 63.93% accuracy) and diabetes progression regression (Lasso, Ridge, ElasticNet, SGD; 5-fold cross-validation). Python, scikit-learn, XGBoost.</p>
+        <a class="proj-link" href="https://github.com/LynaLarem/clinical-ml-benchmark" target="_blank" rel="noopener" data-i18n="p1_lnk">View code &amp; technical report on GitHub →</a>
       </div>
     </div>
     <div class="item">
       <div>
-        <div class="label">Academic project</div>
-        <h3>Facial image classification with a CNN</h3>
+        <div class="label" data-i18n="p2_lbl">Formal methods &amp; concurrency</div>
+        <h3 data-i18n="p2_h3">Formal verification, Petri nets &amp; distributed synchronization</h3>
       </div>
-      <p>End-to-end deep-learning pipeline for multi-class facial image recognition using a convolutional neural network, data augmentation, and validation accuracy tracking.</p>
+      <div>
+        <p data-i18n="p2_p">Collection of formal-methods and concurrency implementations: coverability-tree construction for Petri nets using the Karp–Miller algorithm in Python (boundedness and weak-liveness analysis), LTL/CTL model checking with NuSMV, distributed mutual-exclusion and MPI synchronization algorithms, and deadlock-free multithreaded programming in Java.</p>
+        <a class="proj-link" href="https://github.com/LynaLarem/formal-methods-and-concurrent-systems" target="_blank" rel="noopener" data-i18n="p2_lnk">View repository on GitHub →</a>
+      </div>
     </div>
     <div class="item">
       <div>
-        <div class="label">Academic project</div>
-        <h3>Big Data architecture for online-learning analytics</h3>
+        <div class="label" data-i18n="p3_lbl">Academic project</div>
+        <h3 data-i18n="p3_h3">Facial image classification with a CNN</h3>
       </div>
-      <p>Distributed batch and stream processing pipeline built on a containerized Hadoop cluster (Docker, HDFS, Apache Spark) to compute learner engagement metrics and analytical dashboards.</p>
+      <p data-i18n="p3_p">End-to-end deep-learning pipeline for multi-class facial image recognition using a convolutional neural network, data augmentation, and validation accuracy tracking.</p>
     </div>
     <div class="item">
       <div>
-        <div class="label">Bachelor's final project</div>
-        <h3>Gamified learning web platform</h3>
+        <div class="label" data-i18n="p4_lbl">Academic project</div>
+        <h3 data-i18n="p4_h3">Big Data architecture for online-learning analytics</h3>
       </div>
-      <p>Full-stack educational web application integrating gamification mechanics (React, Spring Boot REST API, MySQL) paired with a 3D educational escape-room game built in Unity. Team of three.</p>
+      <p data-i18n="p4_p">Distributed batch and stream processing pipeline built on a containerized Hadoop cluster (Docker, HDFS, Apache Spark) to compute learner engagement metrics and analytical dashboards.</p>
     </div>
     <div class="item">
       <div>
-        <div class="label">Cloud &amp; DevOps project</div>
-        <h3>Automated deployment of an e-commerce platform</h3>
+        <div class="label" data-i18n="p5_lbl">Bachelor's final project</div>
+        <h3 data-i18n="p5_h3">Gamified learning web platform</h3>
       </div>
-      <p>Cloud provisioning and continuous delivery on AWS using Infrastructure as Code (Terraform), automated CI/CD pipelines (Jenkins), and Docker containers.</p>
+      <p data-i18n="p5_p">Full-stack educational web application integrating gamification mechanics (React, Spring Boot REST API, MySQL) paired with a 3D educational escape-room game built in Unity. Team of three.</p>
     </div>
     <div class="item">
       <div>
-        <div class="label">Academic</div>
-        <h3>Additional coursework projects</h3>
+        <div class="label" data-i18n="p6_lbl">Cloud &amp; DevOps project</div>
+        <h3 data-i18n="p6_h3">Automated deployment of an e-commerce platform</h3>
       </div>
-      <p>Graph data modeling and querying with Neo4j, and enterprise network architecture design (VLAN segmentation, IoT simulation).</p>
+      <p data-i18n="p6_p">Cloud provisioning and continuous delivery on AWS using Infrastructure as Code (Terraform), automated CI/CD pipelines (Jenkins), and Docker containers.</p>
+    </div>
+    <div class="item">
+      <div>
+        <div class="label" data-i18n="p7_lbl">Academic</div>
+        <h3 data-i18n="p7_h3">Additional coursework projects</h3>
+      </div>
+      <p data-i18n="p7_p">Graph data modeling and querying with Neo4j, and enterprise network architecture design (VLAN segmentation, IoT simulation).</p>
     </div>
   </div>
 </section>
 
 <section id="skills">
-  <div class="label">Skills</div>
-  <h2>Tools I work with</h2>
+  <div class="label" data-i18n="sec_sk_lbl">Skills</div>
+  <h2 data-i18n="sec_sk_h2">Tools I work with</h2>
   <div class="skills">
-    <div><h3>Programming</h3><p>Python, Java, JavaScript, C/C++, SQL</p></div>
-    <div><h3>Data &amp; AI</h3><p>Pandas, NumPy, Matplotlib, scikit-learn, XGBoost, Machine Learning, Deep Learning (CNN), Big Data (Hadoop, Spark)</p></div>
+    <div><h3 data-i18n="sk_1">Programming</h3><p>Python, Java, JavaScript, C/C++, SQL</p></div>
+    <div><h3 data-i18n="sk_2">Data &amp; AI</h3><p>Pandas, NumPy, Matplotlib, scikit-learn, XGBoost, Machine Learning, Deep Learning (CNN), Big Data (Hadoop, Spark)</p></div>
     <div><h3>Cloud &amp; DevOps</h3><p>AWS (EC2, S3, RDS, Lambda), Docker, Terraform, Jenkins, CI/CD</p></div>
-    <div><h3>Software</h3><p>Spring Boot, React, Android, Unity, Git/GitHub, LaTeX</p></div>
-    <div><h3>Databases</h3><p>MySQL, PostgreSQL, MongoDB, Neo4j</p></div>
+    <div><h3 data-i18n="sk_4">Software</h3><p>Spring Boot, React, Android, Unity, Git/GitHub, LaTeX</p></div>
+    <div><h3 data-i18n="sk_5">Databases</h3><p>MySQL, PostgreSQL, MongoDB, Neo4j</p></div>
+    <div><h3 data-i18n="sk_6">Formal Methods &amp; Concurrency</h3><p data-i18n="sk_6_p">Model Checking (NuSMV), LTL/CTL, Petri Nets (TINA, Karp–Miller), MPI, Multithreading</p></div>
   </div>
 </section>
 
 <section id="background">
-  <div class="label">Background</div>
-  <h2>Education</h2>
+  <div class="label" data-i18n="sec_bg_lbl">Background</div>
+  <h2 data-i18n="sec_bg_h2">Education</h2>
   <div class="timeline">
-    <div class="row"><div class="when">2024 – 2026</div><div><h3>Master's degree, Computer Science: Software and Intelligent Systems Engineering</h3><p>Université Constantine 2 – Abdelhamid Mehri, Algeria. Year averages: 16.36/20. Thesis: 19/20.</p></div></div>
-    <div class="row"><div class="when">2021 – 2024</div><div><h3>Bachelor's degree (Licence), Computer Science: Software Engineering</h3><p>Same university. Ranked 3rd of 110 students, average 15.81/20, with no resits.</p></div></div>
-    <div class="row"><div class="when">2021</div><div><h3>Baccalauréat, Mathematics stream</h3><p>With honours.</p></div></div>
+    <div class="row"><div class="when">2024 – 2026</div><div><h3 data-i18n="ed_1_h3">Master's degree, Computer Science: Software and Intelligent Systems Engineering</h3><p data-i18n="ed_1_p">Université Constantine 2 – Abdelhamid Mehri, Algeria. Year averages: 13.09/20 (Master 1) and 16.36/20 (Master 2). Thesis: 19/20.</p></div></div>
+    <div class="row"><div class="when">2021 – 2024</div><div><h3 data-i18n="ed_2_h3">Bachelor's degree (Licence), Computer Science: Software Engineering</h3><p data-i18n="ed_2_p">Same university. Ranked 3rd of 110 students, average 15.81/20, with no resits.</p></div></div>
+    <div class="row"><div class="when">2021</div><div><h3 data-i18n="ed_3_h3">Baccalauréat, Mathematics stream</h3><p data-i18n="ed_3_p">With honours.</p></div></div>
   </div>
   <div class="two">
-    <div><h3>Certificates</h3><ul><li>AWS Cloud Foundations (December 2025)</li><li>AWS Machine Learning Foundations (in progress 2026)</li></ul></div>
-    <div><h3>Languages</h3><ul><li>Arabic, native</li><li>French, fluent</li><li>English, good written and spoken</li><li>Turkish, intermediate</li></ul></div>
+    <div><h3 data-i18n="cert_h3">Certificates</h3><ul><li data-i18n="cert_1">AWS Cloud Foundations (December 2025)</li><li data-i18n="cert_2">AWS Machine Learning Foundations (2026)</li></ul></div>
+    <div><h3 data-i18n="lang_h3">Languages</h3><ul><li data-i18n="lang_1">Arabic, native</li><li data-i18n="lang_2">French, fluent</li><li data-i18n="lang_3">English, good written and spoken</li><li data-i18n="lang_4">Turkish, intermediate</li></ul></div>
   </div>
 </section>
 
 <footer id="contact">
-  <div class="label">Contact</div>
-  <h2>Get in touch</h2>
-  <p>For PhD opportunities, research collaborations or questions about my work, feel free to write to me. Code is available on GitHub.</p>
-  <div class="mail"><code id="addr">laremlyna2003@gmail.com</code><button id="copy" type="button">Copy address</button></div>
+  <div class="label" data-i18n="sec_ct_lbl">Contact</div>
+  <h2 data-i18n="sec_ct_h2">Get in touch</h2>
+  <p data-i18n="sec_ct_p">For PhD opportunities, research collaborations or questions about my work, feel free to write to me. Code is available on GitHub.</p>
+  <div class="mail"><code id="addr">laremlyna2003@gmail.com</code><button id="copy" type="button" data-i18n="copy_btn">Copy address</button></div>
   <div class="actions">
     <a class="btn primary" href="https://github.com/LynaLarem" target="_blank" rel="noopener">github.com/LynaLarem</a>
     <a class="btn" href="https://linkedin.com/in/lyna-rouaida-l-4024a3254" target="_blank" rel="noopener">LinkedIn</a>
@@ -259,11 +273,138 @@ footer p{max-width:60ch;margin:0}
 </div>
 <script>
 (function(){
-  var b=document.getElementById('copy'),a=document.getElementById('addr');
-  b.addEventListener('click',function(){
-    var done=function(){b.textContent='Address copied';setTimeout(function(){b.textContent='Copy address'},2000)};
-    var sel=function(){var r=document.createRange();r.selectNodeContents(a);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Address selected'};
-    try{navigator.clipboard.writeText(a.textContent).then(done,sel)}catch(e){sel()}
+  var currentLang = 'en';
+  var dict = {
+    fr: {
+      top_loc: "Portfolio · Constantine, Algérie",
+      nav_research: "Recherche",
+      nav_projects: "Projets",
+      nav_skills: "Compétences",
+      nav_education: "Formation",
+      nav_contact: "Contact",
+      hero_role: "Master en Ingénierie des Logiciels et des Systèmes Intelligents",
+      hero_intro: "Diplômée d'un Master en Ingénierie des Logiciels et des Systèmes Intelligents. Dans le cadre de mon mémoire de Master — <em>Tolérance aux pannes dans les systèmes cyber-physiques médicaux par Runtime Monitoring</em> (noté 19/20) — j'ai conçu un système de surveillance en ligne basé sur des modèles détectant les défaillances de la pompe à insuline d'un pancréas artificiel sans données étiquetées. Je recherche actuellement un contrat doctoral en génie logiciel, intelligence artificielle, systèmes distribués ou méthodes formelles.",
+      hero_interests: "<b>Intérêts de recherche :</b> Génie logiciel ; Intelligence artificielle, Machine Learning &amp; Deep Learning ; Modélisation &amp; Méthodes formelles ; IoT, Cloud Computing, DevOps &amp; Automatisation ; Systèmes cyber-physiques et sûrs de fonctionnement.",
+      fact_1: "<b>3ᵉ sur 110</b> en Licence",
+      fact_2: "Mémoire de Master <b>19/20</b>",
+      fact_3: "Diplôme de Master obtenu en <b>juin 2026</b>",
+      sec_res_lbl: "Recherche",
+      sec_res_h2: "Mémoire de Master",
+      th_meta: "Mémoire de Master · 2026 · encadré par Dr. Fateh Latreche et Mme Rayene Chabani · travail en binôme",
+      th_title: "Tolérance aux pannes dans les systèmes cyber-physiques médicaux par Runtime Monitoring",
+      th_p1: "Un pancréas artificiel délivre automatiquement de l'insuline. En cas de défaillance de la pompe, le patient ne reçoit plus d'insuline et sa glycémie peut atteindre un seuil critique. Le système détecte ces anomalies à partir des signaux déjà présents dans la boucle (capteur continu de glucose et doses d'insuline) et alerte l'utilisateur sur smartphone.",
+      th_s1: "<b>Détecteur par filtre de Kalman.</b> Compare la glycémie mesurée et prédite et analyse les résidus sur une fenêtre glissante, avec un score CUSUM pour les dérives lentes chez le profil adulte.",
+      th_s2: "<b>Détecteur basé sur LISA.</b> Combine une métrique de défaut glycémique, une métrique de défaut d'insuline et la pente glycémique dans un score pondéré avec confirmation temporelle.",
+      th_s3: "<b>Fusion décisionnelle.</b> Trois niveaux de confiance : normal, défaillance suspectée, défaillance confirmée.",
+      th_p2: "Les seuils et tailles de fenêtres sont calibrés hors ligne pour chaque profil de patient et évalués dans le simulateur SimGlucose (UVa/Padova) sur un enfant, un adolescent et un adulte virtuels.",
+      tag_kf: "Filtre de Kalman",
+      tag_rm: "Runtime monitoring",
+      tag_ft: "Tolérance aux pannes",
+      tag_nl: "Sans données étiquetées",
+      tbl_lbl: "Détection en ligne, simulation sur 24 heures, 6 fenêtres de défaillance",
+      th_m: "Méthode",
+      th_p: "Précision",
+      th_r: "Rappel",
+      td_kf: "Filtre de Kalman",
+      td_lisa: "LISA, score pondéré",
+      td_fus: "Fusion décisionnelle",
+      tbl_cap: "La fusion augmente la précision et réduit le rappel. Simulation unique de 24 h : preuve de concept, non une validation clinique.",
+      th_methods: "<b>Méthodes utilisées :</b> estimation d'état et analyse de résidus, détection de rupture pour dérives lentes, calibration de seuils par profil, évaluation par simulation (précision et rappel).",
+      th_next: "<b>Perspective identifiée dans le mémoire :</b> exploiter les scénarios simulés comme jeu de données pour entraîner des modèles d'apprentissage automatique afin d'améliorer la détection.",
+      sec_proj_lbl: "Projets",
+      sec_proj_h2: "Apprentissage automatique, logiciel et systèmes",
+      p1_lbl: "Benchmark ML · Binôme",
+      p1_h3: "Modélisation prédictive sur données cliniques",
+      p1_p: "Évaluation comparative de pipelines de prétraitement (imputation statistique, encodage catégoriel, mise à l'échelle sans fuite de données) et de modèles supervisés sur deux jeux médicaux : classification des maladies cardiaques (KNN, SVM, XGBoost, Random Forest ; précision 63,93 %) et régression de progression du diabète (Lasso, Ridge, ElasticNet, SGD ; validation croisée 5-fold). Python, scikit-learn, XGBoost.",
+      p1_lnk: "Voir le code et le rapport technique sur GitHub →",
+      p2_lbl: "Méthodes formelles &amp; concurrence",
+      p2_h3: "Vérification formelle, réseaux de Petri &amp; synchronisation distribuée",
+      p2_p: "Ensemble d'implémentations en méthodes formelles et concurrence : construction d'arbres de couverture de réseaux de Petri via l'algorithme de Karp–Miller en Python (analyse de bornitude et de vivacité faible), model checking LTL/CTL sous NuSMV, algorithmes d'exclusion mutuelle et de synchronisation distribuée MPI, et programmation multithread sans interblocage en Java.",
+      p2_lnk: "Voir le dépôt sur GitHub →",
+      p3_lbl: "Projet académique",
+      p3_h3: "Classification d'images faciales par CNN",
+      p3_p: "Pipeline complet d'apprentissage profond pour la reconnaissance multi-classe d'images faciales par réseau de neurones convolutif, augmentation de données et suivi de la précision de validation.",
+      p4_lbl: "Projet académique",
+      p4_h3: "Architecture Big Data pour l'analyse de l'e-learning",
+      p4_p: "Pipeline distribué de traitement batch et streaming sur cluster Hadoop conteneurisé (Docker, HDFS, Apache Spark) pour le calcul d'indicateurs d'engagement et tableaux de bord analytiques.",
+      p5_lbl: "Projet de fin de Licence",
+      p5_h3: "Plateforme web d'apprentissage gamifiée",
+      p5_p: "Application web éducative full-stack intégrant des mécaniques de gamification (React, API REST Spring Boot, MySQL) couplée à un jeu d'évasion pédagogique 3D développé sous Unity. Équipe de trois.",
+      p6_lbl: "Projet Cloud &amp; DevOps",
+      p6_h3: "Déploiement automatisé d'une plateforme e-commerce",
+      p6_p: "Provisionnement Cloud et livraison continue sur AWS via Infrastructure as Code (Terraform), pipelines CI/CD automatisés (Jenkins) et conteneurs Docker.",
+      p7_lbl: "Académique",
+      p7_h3: "Autres projets de cursus",
+      p7_p: "Modélisation et requêtage de données graphes avec Neo4j, et conception d'architecture réseau d'entreprise (segmentation VLAN, simulation IoT).",
+      sec_sk_lbl: "Compétences",
+      sec_sk_h2: "Outils et technologies",
+      sk_1: "Programmation",
+      sk_2: "Données &amp; IA",
+      sk_4: "Génie logiciel",
+      sk_5: "Bases de données",
+      sk_6: "Méthodes formelles &amp; Concurrence",
+      sk_6_p: "Model Checking (NuSMV), LTL/CTL, Réseaux de Petri (TINA, Karp–Miller), MPI, Multithreading",
+      sec_bg_lbl: "Parcours",
+      sec_bg_h2: "Formation",
+      ed_1_h3: "Master en Informatique : Ingénierie des Logiciels et des Systèmes Intelligents",
+      ed_1_p: "Université Constantine 2 – Abdelhamid Mehri, Algérie. Moyennes annuelles : 13,09/20 (Master 1) et 16,36/20 (Master 2). Mémoire : 19/20.",
+      ed_2_h3: "Licence en Informatique : Génie Logiciel",
+      ed_2_p: "Même université. Classée 3ᵉ sur 110 étudiants, moyenne 15,81/20, sans rattrapage.",
+      ed_3_h3: "Baccalauréat, série Mathématiques",
+      ed_3_p: "Mention Bien.",
+      cert_h3: "Certifications",
+      cert_1: "AWS Cloud Foundations (Décembre 2025)",
+      cert_2: "AWS Machine Learning Foundations (2026)",
+      lang_h3: "Langues",
+      lang_1: "Arabe, langue maternelle",
+      lang_2: "Français, courant",
+      lang_3: "Anglais, bonne maîtrise écrite et orale",
+      lang_4: "Turc, intermédiaire",
+      sec_ct_lbl: "Contact",
+      sec_ct_h2: "Me contacter",
+      sec_ct_p: "Pour toute opportunité de doctorat, collaboration de recherche ou question sur mes travaux, n'hésitez pas à m'écrire. Le code est disponible sur GitHub.",
+      copy_btn: "Copier l'adresse",
+      copied_msg: "Adresse copiée",
+      selected_msg: "Adresse sélectionnée"
+    }
+  };
+
+  // Store original English strings on load
+  var origText = {}, origHtml = {};
+  document.querySelectorAll('[data-i18n]').forEach(function(el){
+    origText[el.getAttribute('data-i18n')] = el.textContent;
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+    origHtml[el.getAttribute('data-i18n-html')] = el.innerHTML;
+  });
+
+  var toggleBtn = document.getElementById('lang-toggle');
+  function applyLang(lang){
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    toggleBtn.textContent = (lang === 'en') ? 'FR' : 'EN';
+    document.querySelectorAll('[data-i18n]').forEach(function(el){
+      var k = el.getAttribute('data-i18n');
+      el.textContent = (lang === 'fr' && dict.fr[k]) ? dict.fr[k] : origText[k];
+    });
+    document.querySelectorAll('[data-i18n-html]').forEach(function(el){
+      var k = el.getAttribute('data-i18n-html');
+      el.innerHTML = (lang === 'fr' && dict.fr[k]) ? dict.fr[k] : origHtml[k];
+    });
+  }
+
+  toggleBtn.addEventListener('click', function(){
+    applyLang(currentLang === 'en' ? 'fr' : 'en');
+  });
+
+  var b = document.getElementById('copy'), a = document.getElementById('addr');
+  b.addEventListener('click', function(){
+    var doneLabel = (currentLang === 'fr') ? dict.fr.copied_msg : 'Address copied';
+    var selLabel = (currentLang === 'fr') ? dict.fr.selected_msg : 'Address selected';
+    var resetLabel = (currentLang === 'fr') ? dict.fr.copy_btn : origText.copy_btn;
+    var done = function(){b.textContent = doneLabel; setTimeout(function(){b.textContent = resetLabel;}, 2000);};
+    var sel = function(){var r = document.createRange(); r.selectNodeContents(a); var s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = selLabel;};
+    try{navigator.clipboard.writeText(a.textContent).then(done, sel);}catch(e){sel();}
   });
 })();
 </script>
