@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lyna Rouaida Larem · Portfolio</title>
-<meta name="description" content="MSc graduate in Software and Intelligent Systems Engineering. Research interests: Software Engineering, Artificial Intelligence, Machine Learning & Deep Learning, Formal Methods & Modelling, IoT, Cloud & DevOps, and Dependable Systems.">
+<meta name="description" content="MSc graduate in Software and Intelligent Systems Engineering. Research interests: Software Engineering, Artificial Intelligence, Machine Learning & Deep Learning, Formal Methods & Modelling, Real-Time & Embedded Systems, IoT/Edge, Sensor Data Processing, Cloud & DevOps, and Dependable Systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -122,10 +122,11 @@ footer p{max-width:60ch;margin:0}
   <h1>Lyna Rouaida Larem</h1>
   <div class="role" data-i18n="hero_role">MSc in Software &amp; Intelligent Systems Engineering</div>
   <p class="intro" data-i18n-html="hero_intro">I am a Master's graduate in Software and Intelligent Systems Engineering. For my Master's thesis—<em>Fault Tolerance in Medical Cyber-Physical Systems through Runtime Monitoring</em> (graded 19/20)—I developed a model-based runtime monitoring system that detects insulin-pump failures in an artificial pancreas without labelled data. I am currently seeking a PhD position across software engineering, artificial intelligence, distributed systems, or formal methods.</p>
-  <p class="interests" data-i18n-html="hero_interests"><b>Research interests:</b> Software Engineering; Artificial Intelligence, Machine Learning &amp; Deep Learning; System Modelling &amp; Formal Methods; IoT, Cloud Computing, DevOps &amp; Automation; Cyber-Physical &amp; Dependable Systems.</p>
+  <p class="interests" data-i18n-html="hero_interests"><b>Research interests:</b> Software Engineering; Artificial Intelligence, Machine Learning &amp; Deep Learning; System Modelling &amp; Formal Methods; Real-Time &amp; Embedded Systems, IoT/Edge &amp; Sensor Data Processing; Cloud Computing, DevOps &amp; Automation; Cyber-Physical &amp; Dependable Systems.</p>
   <div class="actions">
     <a class="btn primary" href="https://github.com/LynaLarem" target="_blank" rel="noopener">GitHub</a>
     <a class="btn" href="https://linkedin.com/in/lyna-rouaida-l-4024a3254" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn" href="https://drive.google.com/drive/folders/1Me7_AFtu0S8KXBprBuBDAXib54OgIPK2?usp=sharing" target="_blank" rel="noopener" data-i18n="btn_thesis_drive">Master's Thesis &amp; Demo (Drive)</a>
   </div>
   <div class="facts">
     <span data-i18n-html="fact_1"><b>3rd of 110</b> in the Bachelor's degree</span>
@@ -165,8 +166,11 @@ footer p{max-width:60ch;margin:0}
         </table>
       </div>
     </div>
-    <p style="margin:18px 0 0;color:var(--muted);font-size:14.5px" data-i18n-html="th_methods"><b>Methods used:</b> state estimation and residual analysis, change-point detection for slow drifts, threshold calibration per profile, simulation-based evaluation with precision and recall.</p>
+    <p style="margin:18px 0 0;color:var(--muted);font-size:14.5px" data-i18n-html="th_methods"><b>Methods used:</b> online sensor signal processing, state estimation and residual analysis, change-point detection for slow drifts, threshold calibration per profile, simulation-based evaluation with precision and recall.</p>
     <p style="margin:10px 0 0;color:var(--muted);font-size:14.5px" data-i18n-html="th_next"><b>Next step identified in the thesis:</b> use the simulated scenarios as a dataset to train machine-learning models that improve detection.</p>
+    <div class="links">
+      <a class="btn" href="https://drive.google.com/drive/folders/1Me7_AFtu0S8KXBprBuBDAXib54OgIPK2?usp=sharing" target="_blank" rel="noopener" data-i18n="th_drive_lnk">Access full thesis PDF &amp; prototype demo video (Google Drive) →</a>
+    </div>
   </article>
 </section>
 
@@ -284,7 +288,9 @@ footer p{max-width:60ch;margin:0}
       nav_contact: "Contact",
       hero_role: "Master en Ingénierie des Logiciels et des Systèmes Intelligents",
       hero_intro: "Diplômée d'un Master en Ingénierie des Logiciels et des Systèmes Intelligents. Dans le cadre de mon mémoire de Master — <em>Tolérance aux pannes dans les systèmes cyber-physiques médicaux par Runtime Monitoring</em> (noté 19/20) — j'ai conçu un système de surveillance en ligne basé sur des modèles détectant les défaillances de la pompe à insuline d'un pancréas artificiel sans données étiquetées. Je recherche actuellement un contrat doctoral en génie logiciel, intelligence artificielle, systèmes distribués ou méthodes formelles.",
-      hero_interests: "<b>Intérêts de recherche :</b> Génie logiciel ; Intelligence artificielle, Machine Learning &amp; Deep Learning ; Modélisation &amp; Méthodes formelles ; IoT, Cloud Computing, DevOps &amp; Automatisation ; Systèmes cyber-physiques et sûrs de fonctionnement.",
+      btn_thesis_drive: "Mémoire & Démo (Drive)",
+      th_drive_lnk: "Consulter le mémoire complet (PDF) & la vidéo de démonstration (Google Drive) →",
+      hero_interests: "<b>Intérêts de recherche :</b> Génie logiciel ; Intelligence artificielle, Machine Learning &amp; Deep Learning ; Modélisation &amp; Méthodes formelles ; Systèmes temps réel et embarqués, IoT/Edge &amp; traitement de données capteurs ; Cloud Computing, DevOps &amp; Automatisation ; Systèmes cyber-physiques et sûrs de fonctionnement.",
       fact_1: "<b>3ᵉ sur 110</b> en Licence",
       fact_2: "Mémoire de Master <b>19/20</b>",
       fact_3: "Diplôme de Master obtenu en <b>juin 2026</b>",
@@ -309,7 +315,7 @@ footer p{max-width:60ch;margin:0}
       td_lisa: "LISA, score pondéré",
       td_fus: "Fusion décisionnelle",
       tbl_cap: "La fusion augmente la précision et réduit le rappel. Simulation unique de 24 h : preuve de concept, non une validation clinique.",
-      th_methods: "<b>Méthodes utilisées :</b> estimation d'état et analyse de résidus, détection de rupture pour dérives lentes, calibration de seuils par profil, évaluation par simulation (précision et rappel).",
+      th_methods: "<b>Méthodes utilisées :</b> traitement en ligne de signaux capteurs, estimation d'état et analyse de résidus, détection de rupture pour dérives lentes, calibration de seuils par profil, évaluation par simulation (précision et rappel).",
       th_next: "<b>Perspective identifiée dans le mémoire :</b> exploiter les scénarios simulés comme jeu de données pour entraîner des modèles d'apprentissage automatique afin d'améliorer la détection.",
       sec_proj_lbl: "Projets",
       sec_proj_h2: "Apprentissage automatique, logiciel et systèmes",
